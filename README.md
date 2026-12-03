@@ -3,7 +3,6 @@
 This Shopify app contains the `holiday-code-restriction` Shopify Function. It currently has two targets:
 
 - `cart.lines.discounts.generate.run` for cart line discounts
-- `cart.delivery-options.discounts.generate.run` for delivery discounts
 
 ## Development
 
